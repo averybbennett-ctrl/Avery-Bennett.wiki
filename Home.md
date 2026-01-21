@@ -8,7 +8,7 @@ It is intended for recruiters, professors, and collaborators.
 
 ---
 
-## 🎓 About Me
+## About Me
 I am a third-year Economics student specializing in Econometrics with strong interests in
 data analysis, policy evaluation, and applied microeconomics.
 
@@ -16,6 +16,6 @@ My coursework and projects focus on empirical methods using R and economic theor
 to real-world problems.
 
 
-## 📬 Contact
+## Contact
 - Email: avery.bennett@uwaterloo.ca
-- LinkedIn:
+- LinkedIn: www.linkedin.com/in/avery-bennett-7489ab337
