@@ -18,4 +18,5 @@ to real-world problems.
 
 ## Contact
 - Email: avery.bennett@uwaterloo.ca
+- Phone: (519)716-0081
 - LinkedIn: www.linkedin.com/in/avery-bennett-7489ab337
