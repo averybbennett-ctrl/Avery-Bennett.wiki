@@ -9,7 +9,7 @@ It is intended for recruiters, professors, and collaborators.
 ---
 
 ## 📄 Resume
-- [Download Resume (PDF)](LINK_TO_RESUME)
+- 
 
 ---
 
@@ -23,9 +23,7 @@ to real-world problems.
 ---
 
 ## 📊 Projects
-- [Econometrics Projects](Econometrics-Projects)
-- [Policy Analysis](Policy-Analysis)
-- [Data Analysis in R](Data-Analysis-in-R)
+- 
 
 ---
 
@@ -39,5 +37,4 @@ to real-world problems.
 
 ## 📬 Contact
 - Email: avery.bennett@uwaterloo.ca
-- LinkedIn: LINK
-- GitHub: LINK
+- LinkedIn:
